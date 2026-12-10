@@ -7,45 +7,217 @@
 <title>KG STUDIO | 메이플랜드 유틸리티</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#19191b;color:#f2f2f5;font-family:'Segoe UI','Malgun Gothic',sans-serif}
-main{max-width:900px;margin:auto;padding:64px 24px 30px}
-header{text-align:center;margin-bottom:58px}
-.logo{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#6554ed;color:white;font-weight:800;font-size:21px;vertical-align:middle;margin-right:12px}
-h1{font-size:34px;letter-spacing:2px;margin:0}
-header p{color:#a1a3af;font-size:14px;margin:18px 0}
+
+body{
+margin:0;
+background:#19191b;
+color:#f2f2f5;
+font-family:'Segoe UI','Malgun Gothic',sans-serif;
+}
+
+main{
+max-width:900px;
+margin:auto;
+padding:40px 24px 30px;
+}
+
+header{
+text-align:center;
+margin-bottom:48px;
+}
+
+.brand-logo{
+display:block;
+width:440px;
+max-width:100%;
+height:auto;
+margin:0 auto;
+border-radius:18px;
+filter:drop-shadow(0 0 18px rgba(129,114,255,.2));
+}
+
+.brand-slogan{
+color:#b0a4ff;
+font-size:14px;
+font-weight:600;
+letter-spacing:1px;
+margin-top:18px;
+}
+
+.brand-description{
+color:#a1a3af;
+font-size:14px;
+margin:12px 0 0;
+}
+
 section{margin-bottom:36px}
-h2{font-size:16px;border-left:4px solid #8172ff;padding-left:10px;margin:0 0 15px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.card{display:flex;flex-direction:column;background:#292a2e;border:1px solid #41424a;border-radius:14px;padding:20px;min-height:156px;color:inherit;text-decoration:none;transition:background .18s,border-color .18s,transform .18s}
-.card[href]:hover{background:#303039;border-color:#8172ff;transform:translateY(-2px)}
-.card:focus-visible{outline:2px solid #a99bff;outline-offset:3px}
-.head{display:flex;align-items:center;gap:12px;font-weight:700;font-size:16px}
-.symbol{width:34px;height:34px;display:grid;place-items:center;background:#222229;border-radius:9px;color:#b0a4ff}
-.symbol svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.card p{color:#a5a8b5;font-size:13px;line-height:1.7;margin:12px 0 16px}
-.bottom{display:flex;align-items:center;justify-content:space-between;margin-top:auto;font-size:12px}
-.tag{background:#222329;border-radius:12px;padding:4px 9px;color:#a7a9b4}
-.go{color:#a99bff;font-weight:600}
+
+h2{
+font-size:16px;
+border-left:4px solid #8172ff;
+padding-left:10px;
+margin:0 0 15px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:14px;
+}
+
+.card{
+display:flex;
+flex-direction:column;
+background:#292a2e;
+border:1px solid #41424a;
+border-radius:14px;
+padding:20px;
+min-height:156px;
+color:inherit;
+text-decoration:none;
+transition:background .18s,border-color .18s,transform .18s;
+}
+
+.card[href]:hover{
+background:#303039;
+border-color:#8172ff;
+transform:translateY(-2px);
+}
+
+.card:focus-visible{
+outline:2px solid #a99bff;
+outline-offset:3px;
+}
+
+.head{
+display:flex;
+align-items:center;
+gap:12px;
+font-weight:700;
+font-size:16px;
+}
+
+.symbol{
+width:34px;
+height:34px;
+display:grid;
+place-items:center;
+background:#222229;
+border-radius:9px;
+color:#b0a4ff;
+}
+
+.symbol svg{
+width:21px;
+height:21px;
+fill:none;
+stroke:currentColor;
+stroke-width:1.7;
+stroke-linecap:round;
+stroke-linejoin:round;
+}
+
+.card p{
+color:#a5a8b5;
+font-size:13px;
+line-height:1.7;
+margin:12px 0 16px;
+}
+
+.bottom{
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin-top:auto;
+font-size:12px;
+}
+
+.tag{
+background:#222329;
+border-radius:12px;
+padding:4px 9px;
+color:#a7a9b4;
+}
+
+.go{
+color:#a99bff;
+font-weight:600;
+}
+
 .pending{color:#858793}
-footer{text-align:center;color:#777986;border-top:1px solid #33343a;padding:24px 0;font-size:12px}
+
+footer{
+text-align:center;
+color:#777986;
+border-top:1px solid #33343a;
+padding:44px 0;
+font-size:12px;
+}
+
+.footer-brand{
+font-size:20px;
+font-weight:700;
+letter-spacing:5px;
+color:#b0a4ff;
+}
+
+.footer-slogan{
+font-size:13px;
+color:#a0a6b2;
+margin-top:8px;
+}
+
+.footer-copy{
+font-size:11px;
+color:#777f90;
+margin-top:12px;
+}
+
 @media(max-width:560px){
-main{padding:36px 16px 20px}
+main{padding:24px 16px 20px}
 .grid{grid-template-columns:1fr}
-h1{font-size:27px}
 header{margin-bottom:36px}
+.brand-logo{width:320px}
+.brand-slogan{font-size:12px}
+.brand-description{font-size:12px}
 .card{min-height:140px}
 }
 </style>
 </head>
+
 <body>
 <main>
+
 <header>
-<h1><span class="logo">KG</span>KG STUDIO</h1>
-<p>메이플랜드 원정대 관리 및 편의 기능 플랫폼</p>
+<img class="brand-logo" src="kg-logo.png.png" alt="KG STUDIO">
+
+<div class="brand-slogan">
+Built for Players. Designed for Adventure.
+</div>
+
+<p class="brand-description">
+메이플랜드의 모든 모험을 더 편리하게.
+</p>
 </header>
+
 <div id="sections"></div>
-<footer><div style="text-align:center; padding:20px 0;">   <div style="font-size:20px; font-weight:700; letter-spacing:5px; color:#b0a4ff;">     KG STUDIO   </div>   <div style="font-size:13px; color:#a0a6b2; margin-top:8px;">     Built for Players. Designed for Adventure.   </div>   <div style="font-size:11px; color:#777f90; margin-top:12px;">     © 2026 KG STUDIO · Unofficial MapleLand Fan Project   </div> </div></footer>
+
+<footer>
+<div class="footer-brand">
+KG STUDIO
+</div>
+
+<div class="footer-slogan">
+Built for Players. Designed for Adventure.
+</div>
+
+<div class="footer-copy">
+© 2026 KG STUDIO · Unofficial MapleLand Fan Project
+</div>
+</footer>
+
 </main>
+
 <script>
 const icons={
 boss:'<path d="M3 5l4 4 5-6 5 6 4-4-2 14H5z"/><path d="M9 15h6"/>',
