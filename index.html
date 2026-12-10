@@ -259,7 +259,7 @@ if(url)card.href=url;
 card.innerHTML=`
 <div class="head">
 <span class="symbol">
-<svg viewBox="0 0 24 24" aria-hidden="true">${icons[icon]}</svg>
+${name==='혼테일 타이머' ? '<img src="horntail.gif" style="width:48px;height:48px;object-fit:contain;">' : `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[icon]}</svg>`}
 </span>${name}
 </div>
 <p>${desc}</p>
