@@ -1,9 +1,19 @@
 
 <!doctype html>
 <html lang="ko">
-<head> <!-- Google Analytics --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-WTL13VEMH9"></script> <script>   window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());   gtag('config', 'G-WTL13VEMH9'); </script>
-<link rel="icon" type="image/png" href="https://kgstudio-kr.github.io/kg-favicon.png?v=1">
+<head>
 <meta charset="utf-8">
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WTL13VEMH9"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-WTL13VEMH9');
+</script>
+
+<link rel="icon" type="image/png" href="https://kgstudio-kr.github.io/kg-favicon.png?v=1">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
 <title>KG STUDIO | 보스 타이머 &amp; 유틸리티</title>
@@ -22,11 +32,11 @@
 
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "KG STUDIO",
-  "alternateName": "KG스튜디오",
-  "url": "https://kgstudio-kr.github.io/"
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"KG STUDIO",
+  "alternateName":"KG스튜디오",
+  "url":"https://kgstudio-kr.github.io/"
 }
 </script>
 
@@ -183,7 +193,7 @@ font-size:12px;
 font-size:20px;
 font-weight:700;
 letter-spacing:5px;
-color:#b0a4ff;
+color:#ffbf24;
 }
 
 .footer-slogan{
@@ -195,7 +205,188 @@ margin-top:8px;
 .footer-copy{
 font-size:11px;
 color:#777f90;
-margin-top:12px;
+margin-top:16px;
+}
+
+/* 하단 메뉴 */
+
+.footer-links{
+display:flex;
+justify-content:center;
+align-items:center;
+flex-wrap:wrap;
+gap:12px 20px;
+margin-top:24px;
+}
+
+.footer-links button{
+border:0;
+background:none;
+color:#ffbf24;
+font-family:inherit;
+font-size:13px;
+cursor:pointer;
+padding:6px 0;
+}
+
+.footer-links button:hover{
+color:#ffe18a;
+text-decoration:underline;
+}
+
+/* 팝업 디자인 */
+
+.modal{
+width:min(540px,calc(100% - 32px));
+max-height:85vh;
+max-height:85dvh;
+padding:0;
+background:#292a2e;
+color:#f2f2f5;
+border:1px solid #484950;
+border-radius:18px;
+box-shadow:0 20px 80px rgba(0,0,0,.6);
+overflow:auto;
+}
+
+.modal::backdrop{
+background:rgba(0,0,0,.75);
+backdrop-filter:blur(4px);
+}
+
+.modal-header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:12px;
+padding:20px 24px;
+border-bottom:1px solid #41424a;
+}
+
+.modal-title{
+font-size:19px;
+font-weight:700;
+color:#ffbf24;
+margin:0;
+}
+
+.modal-close{
+background:none;
+border:0;
+color:#b8b8c2;
+font-size:27px;
+cursor:pointer;
+line-height:1;
+padding:5px;
+}
+
+.modal-close:hover{color:#fff}
+
+.modal-body{
+padding:24px;
+font-size:14px;
+line-height:1.8;
+color:#c5c6d0;
+}
+
+.modal-body h3{
+color:#f1f1f5;
+font-size:15px;
+margin:22px 0 8px;
+}
+
+.modal-body h3:first-child{margin-top:0}
+
+.modal-body p{margin:8px 0 14px}
+
+.modal-body a{color:#ffbf24}
+
+.modal-body ul{padding-left:20px}
+
+.modal-footer{
+padding:0 24px 24px;
+}
+
+.modal-button{
+display:block;
+width:100%;
+border:1px solid #4a4b54;
+border-radius:9px;
+background:#34353c;
+color:#eee;
+padding:12px;
+font:inherit;
+font-size:13px;
+text-align:center;
+text-decoration:none;
+cursor:pointer;
+}
+
+.modal-button:hover{background:#42434b}
+
+.contact-intro{text-align:center}
+
+.contact-intro strong{
+font-size:16px;
+color:#f2f2f5;
+}
+
+.contact-sub{
+color:#a5a8b5;
+font-size:12px;
+}
+
+.email-box{
+background:#19191b;
+border:1px solid #41424a;
+border-radius:12px;
+padding:24px 12px;
+text-align:center;
+margin:24px 0 16px;
+}
+
+.email-icon{
+font-size:30px;
+color:#ffbf24;
+margin-bottom:8px;
+}
+
+.email-address{
+color:#fff;
+font-size:17px;
+font-weight:700;
+overflow-wrap:anywhere;
+}
+
+.email-label{
+color:#9295a3;
+font-size:12px;
+margin-top:8px;
+}
+
+.contact-actions{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+}
+
+.mail-button{
+background:#ffbf24;
+color:#19191b!important;
+font-weight:700;
+border-color:#ffbf24;
+}
+
+.mail-button:hover{
+background:#ffd15c;
+}
+
+.copy-status{
+min-height:24px;
+text-align:center;
+color:#83d9a1;
+font-size:12px;
+margin-top:8px;
 }
 
 @media(max-width:560px){
@@ -206,6 +397,12 @@ header{margin-bottom:36px}
 .brand-slogan{font-size:12px}
 .brand-description{font-size:12px}
 .card{min-height:140px}
+.footer-links{gap:10px 14px}
+.footer-links button{font-size:12px}
+.modal-header{padding:18px}
+.modal-body{padding:18px}
+.modal-footer{padding:0 18px 18px}
+.email-address{font-size:15px}
 }
 </style>
 </head>
@@ -228,6 +425,7 @@ Built for Players. Designed for Adventure.
 <div id="sections"></div>
 
 <footer>
+
 <div class="footer-brand">
 KG STUDIO
 </div>
@@ -236,12 +434,195 @@ KG STUDIO
 Built for Players. Designed for Adventure.
 </div>
 
+<nav class="footer-links" aria-label="서비스 안내">
+<button type="button" onclick="openModal('privacyModal')">
+개인정보처리방침
+</button>
+
+<button type="button" onclick="openModal('termsModal')">
+이용약관
+</button>
+
+<button type="button" onclick="openModal('contactModal')">
+광고 및 제휴 문의
+</button>
+</nav>
+
 <div class="footer-copy">
 © 2026 KG STUDIO · Unofficial Fan Project
 </div>
-</footer>
 
+</footer>
 </main>
+
+<!-- 개인정보처리방침 팝업 -->
+
+<dialog class="modal" id="privacyModal" aria-labelledby="privacyTitle">
+
+<div class="modal-header">
+<h3 class="modal-title" id="privacyTitle">개인정보처리방침</h3>
+<button type="button" class="modal-close" aria-label="닫기" onclick="closeModal('privacyModal')">×</button>
+</div>
+
+<div class="modal-body">
+
+<p>KG STUDIO는 서비스 제공과 이용 환경 개선을 위해 필요한 정보를 처리합니다.</p>
+
+<h3>1. 처리하는 정보</h3>
+<ul>
+<li>서비스 이용 기록 및 페이지 조회 기록</li>
+<li>브라우저, 기기 및 접속 환경 관련 정보</li>
+<li>원정대 관리 기능에 입력하는 닉네임 및 파티 정보</li>
+<li>문의 시 제공하는 이메일 주소 및 문의 내용</li>
+</ul>
+
+<h3>2. 정보 처리 목적</h3>
+<ul>
+<li>타이머 및 실시간 원정대 관리 기능 제공</li>
+<li>서비스 이용 통계 분석 및 기능 개선</li>
+<li>오류 확인 및 이용자 문의 대응</li>
+</ul>
+
+<h3>3. Google Analytics 및 쿠키</h3>
+<p>본 서비스는 방문자 통계 분석을 위해 Google Analytics를 사용합니다. 이 과정에서 쿠키 및 온라인 식별자와 서비스 이용 정보가 처리될 수 있습니다.</p>
+
+<p>이용자는 브라우저 설정을 통해 쿠키를 제한하거나 삭제할 수 있습니다.</p>
+
+<p>
+<a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>
+</p>
+
+<p>
+<a href="https://tools.google.com/dlpage/gaoptout?hl=ko" target="_blank" rel="noopener noreferrer">Google Analytics 수집 거부 도구</a>
+</p>
+
+<h3>4. Firebase 서비스</h3>
+<p>실시간 타이머 및 원정대 관리 기능을 제공하기 위해 Google Firebase를 이용합니다. 기능 이용 과정에서 입력 정보와 접속 식별 정보가 처리될 수 있습니다.</p>
+
+<p>Google 서비스 이용에 따라 정보가 국외에서 처리될 수 있습니다.</p>
+
+<h3>5. 정보 보관 및 삭제</h3>
+<p>서비스 데이터는 기능 운영 및 문의 대응에 필요한 범위에서 보관합니다. 구체적인 보관 기간은 데이터 종류와 서비스 설정에 따라 달라질 수 있습니다.</p>
+
+<h3>6. 이용자의 권리</h3>
+<p>이용자는 관련 법령에 따라 자신의 개인정보에 대한 열람, 정정, 삭제 및 처리정지 등을 요청할 수 있습니다.</p>
+
+<h3>7. 개인정보 관련 문의</h3>
+<p>
+운영: KG STUDIO<br>
+이메일:
+<a href="mailto:kgstudio.kr@gmail.com">kgstudio.kr@gmail.com</a>
+</p>
+
+</div>
+
+<div class="modal-footer">
+<button type="button" class="modal-button" onclick="closeModal('privacyModal')">닫기</button>
+</div>
+
+</dialog>
+
+<!-- 이용약관 팝업 -->
+
+<dialog class="modal" id="termsModal" aria-labelledby="termsTitle">
+
+<div class="modal-header">
+<h3 class="modal-title" id="termsTitle">이용약관</h3>
+<button type="button" class="modal-close" aria-label="닫기" onclick="closeModal('termsModal')">×</button>
+</div>
+
+<div class="modal-body">
+
+<h3>1. 서비스 안내</h3>
+<p>KG STUDIO는 이용자의 편의를 위한 타이머 및 원정대 관리 기능을 제공하는 비공식 팬 프로젝트입니다.</p>
+
+<h3>2. 서비스 이용</h3>
+<p>이용자는 제공되는 기능을 정상적인 용도로 사용할 수 있으며, 다른 이용자의 서비스 이용을 방해해서는 안 됩니다.</p>
+
+<h3>3. 금지 행위</h3>
+<ul>
+<li>서비스 운영을 방해하는 행위</li>
+<li>서버에 비정상적인 부하를 발생시키는 행위</li>
+<li>타인의 개인정보를 무단으로 입력하거나 수집하는 행위</li>
+<li>서비스의 보안 취약점을 악용하는 행위</li>
+</ul>
+
+<h3>4. 서비스 변경 및 중단</h3>
+<p>서비스는 기능 개선, 점검 또는 운영 환경에 따라 변경되거나 일시적으로 중단될 수 있습니다.</p>
+
+<h3>5. 타이머 이용 안내</h3>
+<p>타이머는 이용자의 편의를 위한 보조 도구입니다. 실제 게임 진행 상황과 차이가 발생할 수 있으므로 이용자는 게임 내 상황을 함께 확인해야 합니다.</p>
+
+<h3>6. 저작권 및 권리 안내</h3>
+<p>서비스에 사용되는 게임 관련 이미지, 명칭 및 기타 콘텐츠의 권리는 각 권리자에게 있습니다. KG STUDIO는 해당 게임의 공식 운영사와 제휴하거나 공식 인증을 받은 서비스가 아닙니다.</p>
+
+<h3>7. 문의</h3>
+<p>
+<a href="mailto:kgstudio.kr@gmail.com">kgstudio.kr@gmail.com</a>
+</p>
+
+</div>
+
+<div class="modal-footer">
+<button type="button" class="modal-button" onclick="closeModal('termsModal')">닫기</button>
+</div>
+
+</dialog>
+
+<!-- 광고 및 제휴 문의 팝업 -->
+
+<dialog class="modal" id="contactModal" aria-labelledby="contactTitle">
+
+<div class="modal-header">
+<h3 class="modal-title" id="contactTitle">광고 및 제휴 문의</h3>
+<button type="button" class="modal-close" aria-label="닫기" onclick="closeModal('contactModal')">×</button>
+</div>
+
+<div class="modal-body">
+
+<div class="contact-intro">
+<strong>KG STUDIO와 함께할 파트너를 모집합니다.</strong>
+
+<p class="contact-sub">
+배너 광고 · 브랜드 홍보 · 제휴 및 협업
+</p>
+</div>
+
+<div class="email-box">
+
+<div class="email-icon">✉</div>
+
+<div class="email-address">
+kgstudio.kr@gmail.com
+</div>
+
+<div class="email-label">
+광고 및 제휴 관련 문의를 보내주세요.
+</div>
+
+</div>
+
+<div class="contact-actions">
+
+<button type="button" class="modal-button" onclick="copyEmail()">
+이메일 복사
+</button>
+
+<a class="modal-button mail-button" href="mailto:kgstudio.kr@gmail.com?subject=KG%20STUDIO%20광고%20및%20제휴%20문의">
+메일 보내기
+</a>
+
+</div>
+
+<div class="copy-status" id="copyStatus" role="status"></div>
+
+</div>
+
+<div class="modal-footer">
+<button type="button" class="modal-button" onclick="closeModal('contactModal')">닫기</button>
+</div>
+
+</dialog>
 
 <script>
 const icons={
@@ -267,6 +648,7 @@ const sections=[
 ];
 
 for(const [title,items] of sections){
+
 const section=document.createElement('section');
 const heading=document.createElement('h2');
 heading.textContent=title;
@@ -276,8 +658,10 @@ const grid=document.createElement('div');
 grid.className='grid';
 
 for(const [name,desc,icon,url,tag] of items){
+
 const card=document.createElement(url?'a':'article');
 card.className='card';
+
 if(url)card.href=url;
 
 card.innerHTML=`
@@ -294,9 +678,77 @@ ${name==='혼테일 타이머' ? '<img src="horntail.gif" style="width:48px;heig
 
 grid.append(card);
 }
+
 section.append(grid);
 document.querySelector('#sections').append(section);
 }
+
+/* 팝업 기능 */
+
+function openModal(id){
+
+const modal=document.getElementById(id);
+
+if(id==='contactModal'){
+document.getElementById('copyStatus').textContent='';
+}
+
+if(!modal.open){
+modal.showModal();
+document.body.style.overflow='hidden';
+}
+
+}
+
+function closeModal(id){
+document.getElementById(id).close();
+}
+
+document.querySelectorAll('.modal').forEach(modal=>{
+
+modal.addEventListener('click',event=>{
+
+if(event.target!==modal)return;
+
+const rect=modal.getBoundingClientRect();
+
+if(
+event.clientX<rect.left||
+event.clientX>rect.right||
+event.clientY<rect.top||
+event.clientY>rect.bottom
+){
+modal.close();
+}
+
+});
+
+modal.addEventListener('close',()=>{
+document.body.style.overflow='';
+});
+
+});
+
+/* 이메일 복사 */
+
+async function copyEmail(){
+
+const status=document.getElementById('copyStatus');
+
+try{
+
+await navigator.clipboard.writeText('kgstudio.kr@gmail.com');
+
+status.textContent='이메일 주소가 복사되었습니다.';
+
+}catch(error){
+
+status.textContent='복사하지 못했습니다. 이메일 주소를 직접 복사해주세요.';
+
+}
+
+}
 </script>
+
 </body>
 </html>
