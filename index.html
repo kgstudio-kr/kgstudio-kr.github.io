@@ -404,6 +404,16 @@ header{margin-bottom:36px}
 .modal-footer{padding:0 18px 18px}
 .email-address{font-size:15px}
 }
+
+.contact-channel{background:#19191b;border:1px solid #41424a;border-radius:12px;padding:16px;margin-top:14px;text-align:center}
+.channel-title{display:flex;align-items:center;gap:8px;color:#f2f2f5;font-weight:700;text-align:left}
+.channel-value{font-size:16px;font-weight:700;color:#fff;margin:10px 0;overflow-wrap:anywhere}
+.discord-button{background:#5865f2;border-color:#5865f2;color:white!important;font-weight:700}
+.discord-button:hover{background:#4752c4}
+.kakao-button{background:#fee500;border-color:#fee500;color:#191919!important;font-weight:700}
+.kakao-button:hover{background:#ffed55}
+.contact-note{text-align:center;font-size:12px;color:#a5a8b5;margin-top:12px}
+
 </style>
 </head>
 
@@ -588,31 +598,25 @@ Built for Players. Designed for Adventure.
 </p>
 </div>
 
-<div class="email-box">
-
-<div class="email-icon">✉</div>
-
-<div class="email-address">
-kgstudio.kr@gmail.com
-</div>
-
-<div class="email-label">
-광고 및 제휴 관련 문의를 보내주세요.
-</div>
-
-</div>
-
+<div class="contact-channel">
+<div class="channel-title"><span aria-hidden="true">✉</span> 이메일 문의</div>
+<div class="channel-value">kgstudio.kr@gmail.com</div>
 <div class="contact-actions">
-
-<button type="button" class="modal-button" onclick="copyEmail()">
-이메일 복사
-</button>
-
-<a class="modal-button mail-button" href="mailto:kgstudio.kr@gmail.com?subject=KG%20STUDIO%20광고%20및%20제휴%20문의">
-메일 보내기
-</a>
-
+<button type="button" class="modal-button" onclick="copyEmail()">이메일 복사</button>
+<a class="modal-button mail-button" href="mailto:kgstudio.kr@gmail.com?subject=KG%20STUDIO%20광고%20및%20제휴%20문의">메일 보내기</a>
 </div>
+</div>
+<div class="contact-channel">
+<div class="channel-title"><span aria-hidden="true">💬</span> 디스코드 문의</div>
+<div class="channel-value">kgstudio_kr</div>
+<button type="button" class="modal-button discord-button" onclick="copyDiscord()">디스코드 아이디 복사</button>
+</div>
+<div class="contact-channel">
+<div class="channel-title"><span aria-hidden="true">💬</span> 카카오톡 오픈채팅</div>
+<div class="channel-value">KG STUDIO 공식 문의</div>
+<a class="modal-button kakao-button" href="https://open.kakao.com/o/spYS9Q0i" target="_blank" rel="noopener noreferrer">오픈채팅 바로가기</a>
+</div>
+<div class="contact-note">광고 · 제휴 · 오류 제보 · 기능 건의</div>
 
 <div class="copy-status" id="copyStatus" role="status"></div>
 
@@ -729,7 +733,7 @@ document.body.style.overflow='';
 
 });
 
-/* 이메일 복사 */
+/* 문의 정보 복사 */
 
 async function copyEmail(){
 
@@ -747,6 +751,15 @@ status.textContent='복사하지 못했습니다. 이메일 주소를 직접 복
 
 }
 
+}
+async function copyDiscord(){
+ const status=document.getElementById('copyStatus');
+ try{
+  await navigator.clipboard.writeText('kgstudio_kr');
+  status.textContent='디스코드 아이디가 복사되었습니다.';
+ }catch(error){
+  status.textContent='복사하지 못했습니다. 디스코드 아이디를 직접 복사해주세요.';
+ }
 }
 </script>
 
