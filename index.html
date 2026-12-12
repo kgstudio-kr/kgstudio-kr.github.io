@@ -644,6 +644,7 @@ Built for Players. Designed for Adventure.
 
 <script>
 const icons={
+market:'<path d="M3 9l2-5h14l2 5v2a3 3 0 01-6 0 3 3 0 01-6 0 3 3 0 01-6 0zM5 14v7h14v-7M10 21v-6h4v6"/>',
 book:'<path d="M12 7v14M3 4h5a4 4 0 014 4 4 4 0 014-4h5v15h-5a4 4 0 00-4 2 4 4 0 00-4-2H3z"/>' ,
 boss:'<path d="M3 5l4 4 5-6 5 6 4-4-2 14H5z"/><path d="M9 15h6"/>',
 party:'<circle cx="9" cy="8" r="3"/><path d="M3 20v-3a6 6 0 0112 0v3M16 5a3 3 0 010 6m2 3a5 5 0 013 5"/>',
@@ -652,6 +653,9 @@ pip:'<rect x="3" y="4" width="18" height="16" rx="2"/><rect x="12" y="11" width=
 };
 
 const sections=[
+['커뮤니티',[
+['KG MARKET · 통합 거래 게시판','메소와 아이템 매물 검색, 찜 목록 및 1:1 채팅 기능을 제공해요.<br>현재 개발용 테스트 서비스이며 실제 거래에 사용하지 마세요.','market','https://kgstudio-kr.github.io/meso-market/']
+]],
 ['보스',[
 ['혼테일 타이머','혼테일 원정대의 타이머와 파티원 상태를 실시간으로 공유해요.<br>공무, 유혹, 버프해제, 다크와이번, 사망·부활 및 입장 순서 관리 기능을 제공해요.','boss','https://kgstudio-kr.github.io/horntail-test/'],
 ['카오스 자쿰 타이머','카오스 자쿰 원정대의 타이머와 파티원 상태를 실시간으로 공유해요.<br>공무, 위협, 첫 단체 유혹, 단체 유혹 및 사망·부활 관리 기능을 제공해요.','boss','https://kgstudio-kr.github.io/chaos-zakum/'],
@@ -692,7 +696,7 @@ ${name==='3차 전직 문제 족보' ? '<img src="data:image/png;base64,iVBORw0K
 </div>
 <p>${desc}</p>
 <div class="bottom">
-<div class="feature-tags">${(icon==='boss'?['실시간 공유','음성 알림','원정대 관리']:name==='홀리심볼 타이머'?['버프 관리','음성 알림']:icon==='book'?['정답 검색','카테고리']:['준비 중']).map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+<div class="feature-tags">${(icon==='boss'?['실시간 공유','음성 알림','원정대 관리']:name==='홀리심볼 타이머'?['버프 관리','음성 알림']:icon==='book'?['정답 검색','카테고리']:icon==='market'?['구매 · 판매','1:1 채팅','매물 검색','테스트 운영']:['준비 중']).map(t=>`<span class="tag">${t}</span>`).join('')}</div>
 <span class="${url?'go':'pending'}">${url?'바로가기 →':'개발 예정'}</span>
 </div>`;
 
