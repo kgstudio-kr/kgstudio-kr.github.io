@@ -1,22 +1,10 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://kgstudio-kr.github.io/</loc>
-  </url>
-  <url>
-    <loc>https://kgstudio-kr.github.io/horntail-test/</loc>
-  </url>
-  <url>
-    <loc>https://kgstudio-kr.github.io/chaos-zakum/</loc>
-  </url>
-  <url>
-    <loc>https://kgstudio-kr.github.io/pinkbean/</loc>
-  </url>
-  <url>
-    <loc>https://kgstudio-kr.github.io/holy-symbol/</loc>
-  </url>
-  <url>
-    <loc>https://kgstudio-kr.github.io/third-job/</loc>
-  </url>
+  <url><loc>https://kgstudio-kr.github.io/</loc></url>
+  <url><loc>https://kgstudio-kr.github.io/horntail-test/</loc></url>
+  <url><loc>https://kgstudio-kr.github.io/chaos-zakum/</loc></url>
+  <url><loc>https://kgstudio-kr.github.io/pinkbean/</loc></url>
+  <url><loc>https://kgstudio-kr.github.io/holy-symbol/</loc></url>
+  <url><loc>https://kgstudio-kr.github.io/third-job/</loc></url>
+  <url><loc>https://kgstudio-kr.github.io/meso-market/</loc></url>
 </urlset>
