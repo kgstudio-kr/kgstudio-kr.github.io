@@ -175,6 +175,7 @@ color:#a7a9b4;
 }
 
 .go{
+margin-left:auto;
 color:#a99bff;
 font-weight:600;
 }
@@ -641,15 +642,15 @@ pip:'<rect x="3" y="4" width="18" height="16" rx="2"/><rect x="12" y="11" width=
 
 const sections=[
 ['보스',[
-['혼테일 타이머','공무, 유혹, 버프해제 및 원정대 사망 타이머','boss','https://kgstudio-kr.github.io/horntail-test/','V2.8'],
-['카오스 자쿰 타이머','카오스 자쿰 원정대 관리 및 스킬 타이머','boss','https://kgstudio-kr.github.io/chaos-zakum/','V1.0'],
-['핑크빈 타이머','아리엘, 공반, 미니빈 타이머 및 실시간 원정대 관리','boss','https://kgstudio-kr.github.io/pinkbean/','V1.0']
+['혼테일 타이머','공무, 유혹, 버프해제 및 원정대 사망 타이머','boss','https://kgstudio-kr.github.io/horntail-test/'],
+['카오스 자쿰 타이머','카오스 자쿰 원정대 관리 및 스킬 타이머','boss','https://kgstudio-kr.github.io/chaos-zakum/'],
+['핑크빈 타이머','아리엘, 공반, 미니빈 타이머 및 실시간 원정대 관리','boss','https://kgstudio-kr.github.io/pinkbean/']
 ]],
 ['파티',[
 ['파티 공유 타이머','파티원과 실시간으로 공유하는 온라인 타이머','party']
 ]],
 ['유틸리티',[
-['홀리심볼 타이머','사냥 중 홀리심볼 버프 시간 관리','timer','https://kgstudio-kr.github.io/holy-symbol/','개인용'],
+['홀리심볼 타이머','사냥 중 홀리심볼 버프 시간 관리','timer','https://kgstudio-kr.github.io/holy-symbol/'],
 ['PIP 타이머','게임 화면 위에 띄워 사용하는 타이머','pip']
 ]]
 ];
@@ -679,7 +680,7 @@ ${name==='혼테일 타이머' ? '<img src="horntail.gif" style="width:48px;heig
 </div>
 <p>${desc}</p>
 <div class="bottom">
-<span class="tag">${tag||'준비 중'}</span>
+${url?'':'<span class="tag">준비 중</span>'}
 <span class="${url?'go':'pending'}">${url?'바로가기 →':'개발 예정'}</span>
 </div>`;
 
